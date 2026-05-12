@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bihar Public School - Quality Education</title>
+    <title>Delhi Public School - Quality Education</title>
     <style>
         /* ===== RESET AND BASE STYLES ===== */
         * {
